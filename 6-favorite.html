@@ -74,90 +74,7 @@
         <p>Your Favorite</p>
     </div>
     <hr style="width: 95%; margin-top: -30px; border: 1px solid rgba(0, 0, 0, 0.7)">
-    <div class="main">
-        <div class="des-card"> <a href="">
-            <img src="Images/Angkor Wat.jpg" alt="Angkor Wat">
-            <div class="text">
-                <p style="font-size: 18px; font-weight: 600;">Angkor Wat</p>
-                <p style="font-size: 15px; margin-top: -20px; color: #282727;">Cambodia</p>
-                <div class="fav">
-                    <img src="Images/Heart.png" alt="Star">
-                    <p>Favorite</p>
-                </div>
-            </div>
-        </a></div>
-        <div class="des-card"> <a href="">
-            <img src="Images/Swiss Alps.jpg" alt="Swiss Alps">
-            <div class="text">
-                <p style="font-size: 18px; font-weight: 600;">Swiss Alps</p>
-                <p style="font-size: 15px; margin-top: -20px; color: #282727;">Switzerland</p>
-                <div class="fav">
-                    <img src="Images/Heart.png" alt="Star">
-                    <p>Favorite</p>
-                </div>
-            </div>
-        </a></div>
-        <div class="des-card"> <a href="">
-            <img src="Images/Koh Rong.jpg" alt="Koh Rong">
-            <div class="text">
-                <p style="font-size: 18px; font-weight: 600;">Koh Rong</p>
-                <p style="font-size: 15px; margin-top: -20px; color: #282727;">Cambodia</p>
-                <div class="fav">
-                    <img src="Images/Heart.png" alt="Star">
-                    <p>Favorite</p>
-                </div>
-            </div>
-        </a></div>
-        <div class="des-card"> <a href="">
-            <img src="Images/Fiordland.jpg" alt="Fiordland">
-            <div class="text">
-                <p style="font-size: 18px; font-weight: 600;">Fiordland N.Park</p>
-                <p style="font-size: 15px; margin-top: -20px; color: #282727;">Croatia</p>
-                <div class="fav">
-                    <img src="Images/Heart.png" alt="Star">
-                    <p>Favorite</p>
-                </div>
-            </div>
-        </a></div>
-        <div class="des-card"> <a href="">
-            <img src="Images/Chongqing.jpg" alt="Chongqing">
-            <div class="text">
-                <p style="font-size: 18px; font-weight: 600;">Chongqing City</p>
-                <p style="font-size: 15px; margin-top: -20px; color: #282727;">China</p>
-                <div class="fav">
-                    <img src="Images/Heart.png" alt="Star">
-                    <p>Favorite</p>
-                </div>
-            </div>
-        </a></div>
-        <div class="des-card"> <a href="">
-            <img src="Images/Machu Picchu.jpg" alt="Machu Pichu">
-            <div class="text">
-                <p style="font-size: 18px; font-weight: 600;">Machu Pichu</p>
-                <p style="font-size: 15px; margin-top: -20px; color: #282727;">Peru</p>
-                <div class="fav">
-                    <img src="Images/Heart.png" alt="Star">
-                    <p>Favorite</p>
-                </div>
-            </div>
-        </a></div>
-        <div class="des-card"> <a href="">
-            <img src="Images/Mt. Fuji.jpg" alt="Mt.FUJI">
-            <div class="text">
-                <p style="font-size: 18px; font-weight: 600;">Mt. Fuji</p>
-                <p style="font-size: 15px; margin-top: -20px; color: #282727;">Japan</p>
-                <div class="fav">
-                    <img src="Images/Heart.png" alt="Star">
-                    <p>Favorite</p>
-                </div>
-            </div>
-        </a></div>
-        <div class="des-card" style="background-color: rgb(238, 238, 238);"><a href="5-category.html">
-            <img src="Images/Add.png" alt="Add" style="width: 100px; height: 100px;
-            margin-top: 100px; margin-left: 80px;">
-        </a>
-        </div>
-    </div>
+    <div class="main" data-favorites-container></div>
     <script>
         function showSidebar() {
             const sidebar = document.querySelector('.navsidebar');
@@ -185,5 +102,7 @@
         updateLink();
         select.addEventListener("change", updateLink);
     </script>
+    <script src="domner.data.js"></script>
+    <script src="domner.favorites.js"></script>
 </body>
 </html>
